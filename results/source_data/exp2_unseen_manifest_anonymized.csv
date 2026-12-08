@@ -1,0 +1,6 @@
+source_id,typology,schema,ifcroot_count,ifcproduct_count,distinct_root_guids,missing_root_guids,duplicate_root_guids,storeys,size_mb,query_count,max_globalid_overlap_with_train,sha256_match_with_train,normalized_stem_match_with_train
+U1,building services model,IFC2X3,2574,283,2574,0,0,3,9.39839,88,0,False,False
+U2,multistorey structural model,IFC2X3,3362,375,3362,0,0,19,89.596685,87,0,False,False
+U3,office building,IFC2X3,1206,254,1206,0,0,0,1.99588,25,0,False,False
+U4,industrial building,IFC2X3,2569,529,2569,0,0,0,9.560437,25,0,False,False
+U5,residential building,IFC2X3,43186,10943,43186,0,0,0,35.313874,25,0,False,False

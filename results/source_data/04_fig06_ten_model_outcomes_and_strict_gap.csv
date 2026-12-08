@@ -1,0 +1,11 @@
+model,condition,group,norm_match_n,norm_match_pct,crash_n,crash_pct,completed_unmatched_n,completed_unmatched_pct,strict_match_n,strict_match_pct,norm_minus_strict_pp
+Qwen14,Base,Local,6,0.48,1237,98.96,7,0.56,4,0.32,0.16
+Qwen14,IFC-SFT,Local,945,75.6,118,9.44,187,14.96,825,66.0,9.6
+Qwen7,Base,Local,26,2.08,1202,96.16,22,1.76,15,1.2,0.88
+Qwen7,IFC-SFT,Local,182,14.56,969,77.52,99,7.92,181,14.48,0.08
+DeepSeek7,Base,Local,162,12.96,775,62.0,313,25.04,159,12.72,0.24
+DeepSeek7,IFC-SFT,Local,258,20.64,926,74.08,66,5.28,257,20.56,0.08
+GPT-5.4,External,External,822,65.76,197,15.76,231,18.48,691,55.28,10.48
+GPT-5.5,External,External,919,73.52,29,2.32,302,24.16,751,60.08,13.44
+DS-V4-Pro,External,External,618,49.44,409,32.72,223,17.84,505,40.4,9.04
+Claude Opus 5,External,External,853,68.24,32,2.56,365,29.2,723,57.84,10.4

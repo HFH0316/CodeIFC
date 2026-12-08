@@ -1,0 +1,17 @@
+block,item,value_1,value_2,delta_pp_or_note
+panel_a_family_diff,Identity/type,215 (86.00%),180 (72.00%),+14.00
+panel_a_family_diff,Geometry/quantity,195 (78.00%),147 (58.80%),+19.20
+panel_a_family_diff,Semantic property,183 (73.20%),206 (82.40%),-9.20
+panel_a_family_diff,Construction relation,167 (66.80%),188 (75.20%),-8.40
+panel_a_family_diff,Spatial containment,185 (74.00%),198 (79.20%),-5.20
+panel_b_2x2,Both match,764,61.12%,Shared passes
+panel_b_2x2,Qwen14 only,181,14.48%,Local-exclusive
+panel_b_2x2,GPT-5.5 only,155,12.40%,External-exclusive
+panel_b_2x2,Neither match,150,12.00%,Joint misses
+panel_c_policies,Fixed GPT-5.5,919,73.52%,-2.08
+panel_c_policies,Fixed Qwen14 IFC-SFT,945,75.60%,+0.00
+panel_c_policies,Five-fold global,945,75.60%,+0.00
+panel_c_policies,Five-fold family (supplied labels),1002,80.16%,+4.56
+panel_c_policies,In-sample family (supplied labels),1002,80.16%,+4.56
+panel_c_policies,Per-record oracle union (upper bound),1100,88.00%,+12.40
+sensitivity_1199,Qwen14 / GPT-5.5 / Five-fold family,924 / 899 / 982,176 Qwen-only / 151 GPT-only,51-key union excluded

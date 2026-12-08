@@ -1,0 +1,101 @@
+axis,category_id,category_name,model_condition,matches_out_of_250,pass_rate_pct
+Information family,1,Identity/type,Qwen14 IFC-SFT,215,86.00
+Information family,2,Geometry/quantity,Qwen14 IFC-SFT,195,78.00
+Information family,3,Semantic property,Qwen14 IFC-SFT,183,73.20
+Information family,4,Construction relation,Qwen14 IFC-SFT,167,66.80
+Information family,5,Spatial containment,Qwen14 IFC-SFT,185,74.00
+Query operation,1,Fact retrieval,Qwen14 IFC-SFT,160,64.00
+Query operation,2,Verification,Qwen14 IFC-SFT,208,83.20
+Query operation,3,Comparison,Qwen14 IFC-SFT,189,75.60
+Query operation,4,Aggregation/counting,Qwen14 IFC-SFT,218,87.20
+Query operation,5,Listing/filtering,Qwen14 IFC-SFT,170,68.00
+Information family,1,Identity/type,GPT-5.5,180,72.00
+Information family,2,Geometry/quantity,GPT-5.5,147,58.80
+Information family,3,Semantic property,GPT-5.5,206,82.40
+Information family,4,Construction relation,GPT-5.5,188,75.20
+Information family,5,Spatial containment,GPT-5.5,198,79.20
+Query operation,1,Fact retrieval,GPT-5.5,144,57.60
+Query operation,2,Verification,GPT-5.5,214,85.60
+Query operation,3,Comparison,GPT-5.5,153,61.20
+Query operation,4,Aggregation/counting,GPT-5.5,219,87.60
+Query operation,5,Listing/filtering,GPT-5.5,189,75.60
+Information family,1,Identity/type,Claude Opus 5,179,71.60
+Information family,2,Geometry/quantity,Claude Opus 5,132,52.80
+Information family,3,Semantic property,Claude Opus 5,203,81.20
+Information family,4,Construction relation,Claude Opus 5,176,70.40
+Information family,5,Spatial containment,Claude Opus 5,163,65.20
+Query operation,1,Fact retrieval,Claude Opus 5,164,65.60
+Query operation,2,Verification,Claude Opus 5,194,77.60
+Query operation,3,Comparison,Claude Opus 5,131,52.40
+Query operation,4,Aggregation/counting,Claude Opus 5,220,88.00
+Query operation,5,Listing/filtering,Claude Opus 5,144,57.60
+Information family,1,Identity/type,GPT-5.4,140,56.00
+Information family,2,Geometry/quantity,GPT-5.4,163,65.20
+Information family,3,Semantic property,GPT-5.4,182,72.80
+Information family,4,Construction relation,GPT-5.4,160,64.00
+Information family,5,Spatial containment,GPT-5.4,177,70.80
+Query operation,1,Fact retrieval,GPT-5.4,135,54.00
+Query operation,2,Verification,GPT-5.4,172,68.80
+Query operation,3,Comparison,GPT-5.4,167,66.80
+Query operation,4,Aggregation/counting,GPT-5.4,196,78.40
+Query operation,5,Listing/filtering,GPT-5.4,152,60.80
+Information family,1,Identity/type,DS-V4-Pro,96,38.40
+Information family,2,Geometry/quantity,DS-V4-Pro,89,35.60
+Information family,3,Semantic property,DS-V4-Pro,136,54.40
+Information family,4,Construction relation,DS-V4-Pro,117,46.80
+Information family,5,Spatial containment,DS-V4-Pro,180,72.00
+Query operation,1,Fact retrieval,DS-V4-Pro,129,51.60
+Query operation,2,Verification,DS-V4-Pro,139,55.60
+Query operation,3,Comparison,DS-V4-Pro,98,39.20
+Query operation,4,Aggregation/counting,DS-V4-Pro,131,52.40
+Query operation,5,Listing/filtering,DS-V4-Pro,121,48.40
+Information family,1,Identity/type,DeepSeek7 IFC-SFT,49,19.60
+Information family,2,Geometry/quantity,DeepSeek7 IFC-SFT,112,44.80
+Information family,3,Semantic property,DeepSeek7 IFC-SFT,74,29.60
+Information family,4,Construction relation,DeepSeek7 IFC-SFT,2,0.80
+Information family,5,Spatial containment,DeepSeek7 IFC-SFT,21,8.40
+Query operation,1,Fact retrieval,DeepSeek7 IFC-SFT,57,22.80
+Query operation,2,Verification,DeepSeek7 IFC-SFT,38,15.20
+Query operation,3,Comparison,DeepSeek7 IFC-SFT,109,43.60
+Query operation,4,Aggregation/counting,DeepSeek7 IFC-SFT,52,20.80
+Query operation,5,Listing/filtering,DeepSeek7 IFC-SFT,2,0.80
+Information family,1,Identity/type,Qwen7 IFC-SFT,64,25.60
+Information family,2,Geometry/quantity,Qwen7 IFC-SFT,25,10.00
+Information family,3,Semantic property,Qwen7 IFC-SFT,56,22.40
+Information family,4,Construction relation,Qwen7 IFC-SFT,28,11.20
+Information family,5,Spatial containment,Qwen7 IFC-SFT,9,3.60
+Query operation,1,Fact retrieval,Qwen7 IFC-SFT,34,13.60
+Query operation,2,Verification,Qwen7 IFC-SFT,75,30.00
+Query operation,3,Comparison,Qwen7 IFC-SFT,39,15.60
+Query operation,4,Aggregation/counting,Qwen7 IFC-SFT,33,13.20
+Query operation,5,Listing/filtering,Qwen7 IFC-SFT,1,0.40
+Information family,1,Identity/type,DeepSeek7 Base,48,19.20
+Information family,2,Geometry/quantity,DeepSeek7 Base,24,9.60
+Information family,3,Semantic property,DeepSeek7 Base,42,16.80
+Information family,4,Construction relation,DeepSeek7 Base,16,6.40
+Information family,5,Spatial containment,DeepSeek7 Base,32,12.80
+Query operation,1,Fact retrieval,DeepSeek7 Base,58,23.20
+Query operation,2,Verification,DeepSeek7 Base,44,17.60
+Query operation,3,Comparison,DeepSeek7 Base,46,18.40
+Query operation,4,Aggregation/counting,DeepSeek7 Base,9,3.60
+Query operation,5,Listing/filtering,DeepSeek7 Base,5,2.00
+Information family,1,Identity/type,Qwen7 Base,11,4.40
+Information family,2,Geometry/quantity,Qwen7 Base,2,0.80
+Information family,3,Semantic property,Qwen7 Base,9,3.60
+Information family,4,Construction relation,Qwen7 Base,1,0.40
+Information family,5,Spatial containment,Qwen7 Base,3,1.20
+Query operation,1,Fact retrieval,Qwen7 Base,3,1.20
+Query operation,2,Verification,Qwen7 Base,1,0.40
+Query operation,3,Comparison,Qwen7 Base,5,2.00
+Query operation,4,Aggregation/counting,Qwen7 Base,2,0.80
+Query operation,5,Listing/filtering,Qwen7 Base,15,6.00
+Information family,1,Identity/type,Qwen14 Base,1,0.40
+Information family,2,Geometry/quantity,Qwen14 Base,1,0.40
+Information family,3,Semantic property,Qwen14 Base,0,0.00
+Information family,4,Construction relation,Qwen14 Base,4,1.60
+Information family,5,Spatial containment,Qwen14 Base,0,0.00
+Query operation,1,Fact retrieval,Qwen14 Base,0,0.00
+Query operation,2,Verification,Qwen14 Base,1,0.40
+Query operation,3,Comparison,Qwen14 Base,3,1.20
+Query operation,4,Aggregation/counting,Qwen14 Base,0,0.00
+Query operation,5,Listing/filtering,Qwen14 Base,2,0.80

@@ -1,0 +1,26 @@
+{
+  "R0_static_5shot": {
+    "shared_pass": 630,
+    "sft_only": 315,
+    "rag_only": 111,
+    "joint_miss": 194
+  },
+  "R1_bm25_k3_clean": {
+    "shared_pass": 885,
+    "sft_only": 60,
+    "rag_only": 207,
+    "joint_miss": 98
+  },
+  "R2_bm25_k5_clean": {
+    "shared_pass": 893,
+    "sft_only": 52,
+    "rag_only": 204,
+    "joint_miss": 101
+  },
+  "R3_bm25_k5_xsrc": {
+    "shared_pass": 846,
+    "sft_only": 99,
+    "rag_only": 183,
+    "joint_miss": 122
+  }
+}

@@ -1,0 +1,1496 @@
+{
+  "complete": true,
+  "passed": true,
+  "models": {
+    "M1": {
+      "with-bbox": [
+        {
+          "passed": true,
+          "nodes": 12149,
+          "edge_triples": 16589,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 845,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 424,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            }
+          ],
+          "envelope_s": 228.1118955439888,
+          "conversion_s": 220.23271195124835
+        },
+        {
+          "passed": true,
+          "nodes": 12149,
+          "edge_triples": 16589,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 845,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 424,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            }
+          ],
+          "envelope_s": 623.589593464043,
+          "conversion_s": 599.4512269799598
+        },
+        {
+          "passed": true,
+          "nodes": 12149,
+          "edge_triples": 16589,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 845,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 424,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            }
+          ],
+          "envelope_s": 642.6943249506876,
+          "conversion_s": 615.2227098499425
+        }
+      ],
+      "semantic-only": [
+        {
+          "passed": true,
+          "nodes": 12149,
+          "edge_triples": 16589,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 845,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 424,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            }
+          ],
+          "envelope_s": 26.412931606173515,
+          "conversion_s": 18.977583661209792
+        },
+        {
+          "passed": true,
+          "nodes": 12149,
+          "edge_triples": 16589,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 845,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 424,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            }
+          ],
+          "envelope_s": 64.52724708477035,
+          "conversion_s": 41.41428648820147
+        },
+        {
+          "passed": true,
+          "nodes": 12149,
+          "edge_triples": 16589,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 845,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 424,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            }
+          ],
+          "envelope_s": 61.608331116847694,
+          "conversion_s": 38.30176028423011
+        }
+      ]
+    },
+    "M2": {
+      "with-bbox": [
+        {
+          "passed": true,
+          "nodes": 1191,
+          "edge_triples": 2570,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 49,
+              "contexts": 49,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5915,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 42.14195320568979,
+          "conversion_s": 39.716446698177606
+        },
+        {
+          "passed": true,
+          "nodes": 1191,
+          "edge_triples": 2570,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 49,
+              "contexts": 49,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5915,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 118.02966351853684,
+          "conversion_s": 111.60789436288178
+        },
+        {
+          "passed": true,
+          "nodes": 1191,
+          "edge_triples": 2570,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 49,
+              "contexts": 49,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5915,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 91.22072285832837,
+          "conversion_s": 85.52998431725428
+        }
+      ],
+      "semantic-only": [
+        {
+          "passed": true,
+          "nodes": 1191,
+          "edge_triples": 2570,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 49,
+              "contexts": 49,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5915,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 11.063327142037451,
+          "conversion_s": 6.879533437080681
+        },
+        {
+          "passed": true,
+          "nodes": 1191,
+          "edge_triples": 2570,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 49,
+              "contexts": 49,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5915,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 13.237387997563928,
+          "conversion_s": 7.6536401230841875
+        },
+        {
+          "passed": true,
+          "nodes": 1191,
+          "edge_triples": 2570,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 49,
+              "contexts": 49,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5915,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 12.240105899982154,
+          "conversion_s": 6.892905368935317
+        }
+      ]
+    },
+    "M3": {
+      "with-bbox": [
+        {
+          "passed": true,
+          "nodes": 546,
+          "edge_triples": 653,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 24,
+              "contexts": 24,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 45,
+              "contexts": 45,
+              "match": true
+            }
+          ],
+          "envelope_s": 355.00581852486357,
+          "conversion_s": 348.23185343528166
+        },
+        {
+          "passed": true,
+          "nodes": 546,
+          "edge_triples": 653,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 24,
+              "contexts": 24,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 45,
+              "contexts": 45,
+              "match": true
+            }
+          ],
+          "envelope_s": 623.5597608131357,
+          "conversion_s": 612.6047161463648
+        },
+        {
+          "passed": true,
+          "nodes": 546,
+          "edge_triples": 653,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 24,
+              "contexts": 24,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 45,
+              "contexts": 45,
+              "match": true
+            }
+          ],
+          "envelope_s": 608.5265943980776,
+          "conversion_s": 597.3013830156997
+        }
+      ],
+      "semantic-only": [
+        {
+          "passed": true,
+          "nodes": 546,
+          "edge_triples": 653,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 24,
+              "contexts": 24,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 45,
+              "contexts": 45,
+              "match": true
+            }
+          ],
+          "envelope_s": 14.624683622736484,
+          "conversion_s": 8.815572942141443
+        },
+        {
+          "passed": true,
+          "nodes": 546,
+          "edge_triples": 653,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 24,
+              "contexts": 24,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 45,
+              "contexts": 45,
+              "match": true
+            }
+          ],
+          "envelope_s": 23.98525352915749,
+          "conversion_s": 15.314257600344718
+        },
+        {
+          "passed": true,
+          "nodes": 546,
+          "edge_triples": 653,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 1,
+              "contexts": 1,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 24,
+              "contexts": 24,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 45,
+              "contexts": 45,
+              "match": true
+            }
+          ],
+          "envelope_s": 23.50858028186485,
+          "conversion_s": 14.040549749974161
+        }
+      ]
+    },
+    "M4": {
+      "with-bbox": [
+        {
+          "passed": true,
+          "nodes": 1091,
+          "edge_triples": 3012,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 570,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 622,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 343,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 42.303285552188754,
+          "conversion_s": 39.11414807010442
+        },
+        {
+          "passed": true,
+          "nodes": 1091,
+          "edge_triples": 3012,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 570,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 622,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 343,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 57.11936369817704,
+          "conversion_s": 53.850266808178276
+        },
+        {
+          "passed": true,
+          "nodes": 1091,
+          "edge_triples": 3012,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 570,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 622,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 343,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 37.075362941715866,
+          "conversion_s": 34.16884024115279
+        }
+      ],
+      "semantic-only": [
+        {
+          "passed": true,
+          "nodes": 1091,
+          "edge_triples": 3012,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 570,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 622,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 343,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 7.625403324142098,
+          "conversion_s": 4.2272320869378746
+        },
+        {
+          "passed": true,
+          "nodes": 1091,
+          "edge_triples": 3012,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 570,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 622,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 343,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 8.880464870948344,
+          "conversion_s": 5.165377534925938
+        },
+        {
+          "passed": true,
+          "nodes": 1091,
+          "edge_triples": 3012,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 570,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 622,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 343,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 7.2382403886877,
+          "conversion_s": 4.132514717057347
+        }
+      ]
+    },
+    "M5": {
+      "with-bbox": [
+        {
+          "passed": true,
+          "nodes": 1273,
+          "edge_triples": 3128,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 140,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5,
+              "contexts": 5,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 10345,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 198.97378941066563,
+          "conversion_s": 194.96933002071455
+        },
+        {
+          "passed": true,
+          "nodes": 1273,
+          "edge_triples": 3128,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 140,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5,
+              "contexts": 5,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 10345,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 266.01432954287156,
+          "conversion_s": 260.87115463474765
+        },
+        {
+          "passed": true,
+          "nodes": 1273,
+          "edge_triples": 3128,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 140,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5,
+              "contexts": 5,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 10345,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 159.39685834012926,
+          "conversion_s": 155.37912150565535
+        }
+      ],
+      "semantic-only": [
+        {
+          "passed": true,
+          "nodes": 1273,
+          "edge_triples": 3128,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 140,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5,
+              "contexts": 5,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 10345,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 7.9859963660128415,
+          "conversion_s": 4.32977633131668
+        },
+        {
+          "passed": true,
+          "nodes": 1273,
+          "edge_triples": 3128,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 140,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5,
+              "contexts": 5,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 10345,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 8.733906283043325,
+          "conversion_s": 4.741964767221361
+        },
+        {
+          "passed": true,
+          "nodes": 1273,
+          "edge_triples": 3128,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 140,
+              "contexts": 100,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 5,
+              "contexts": 5,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 10345,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 6.917054038029164,
+          "conversion_s": 3.591430793981999
+        }
+      ]
+    },
+    "M6": {
+      "with-bbox": [
+        {
+          "passed": true,
+          "nodes": 128,
+          "edge_triples": 222,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 11,
+              "contexts": 11,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 96,
+              "contexts": 96,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 34,
+              "contexts": 34,
+              "match": true
+            }
+          ],
+          "envelope_s": 17.709950909018517,
+          "conversion_s": 15.09191009402275
+        },
+        {
+          "passed": true,
+          "nodes": 128,
+          "edge_triples": 222,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 11,
+              "contexts": 11,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 96,
+              "contexts": 96,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 34,
+              "contexts": 34,
+              "match": true
+            }
+          ],
+          "envelope_s": 27.99994998378679,
+          "conversion_s": 24.940126207191497
+        },
+        {
+          "passed": true,
+          "nodes": 128,
+          "edge_triples": 222,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 11,
+              "contexts": 11,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 96,
+              "contexts": 96,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 34,
+              "contexts": 34,
+              "match": true
+            }
+          ],
+          "envelope_s": 18.883802733849734,
+          "conversion_s": 16.335870588198304
+        }
+      ],
+      "semantic-only": [
+        {
+          "passed": true,
+          "nodes": 128,
+          "edge_triples": 222,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 11,
+              "contexts": 11,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 96,
+              "contexts": 96,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 34,
+              "contexts": 34,
+              "match": true
+            }
+          ],
+          "envelope_s": 3.595412862021476,
+          "conversion_s": 1.080953175202012
+        },
+        {
+          "passed": true,
+          "nodes": 128,
+          "edge_triples": 222,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 11,
+              "contexts": 11,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 96,
+              "contexts": 96,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 34,
+              "contexts": 34,
+              "match": true
+            }
+          ],
+          "envelope_s": 3.910962922964245,
+          "conversion_s": 1.1834045690484345
+        },
+        {
+          "passed": true,
+          "nodes": 128,
+          "edge_triples": 222,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 11,
+              "contexts": 11,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 96,
+              "contexts": 96,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 34,
+              "contexts": 34,
+              "match": true
+            }
+          ],
+          "envelope_s": 4.201874594669789,
+          "conversion_s": 1.2164373812265694
+        }
+      ]
+    },
+    "M7": {
+      "with-bbox": [
+        {
+          "passed": true,
+          "nodes": 1155,
+          "edge_triples": 1252,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 39,
+              "contexts": 39,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 3784,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 357.34517427533865,
+          "conversion_s": 354.02988254697993
+        },
+        {
+          "passed": true,
+          "nodes": 1155,
+          "edge_triples": 1252,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 39,
+              "contexts": 39,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 3784,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 430.30489466292784,
+          "conversion_s": 426.92732731392607
+        },
+        {
+          "passed": true,
+          "nodes": 1155,
+          "edge_triples": 1252,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 39,
+              "contexts": 39,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 3784,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 263.70465878304094,
+          "conversion_s": 261.028944557067
+        }
+      ],
+      "semantic-only": [
+        {
+          "passed": true,
+          "nodes": 1155,
+          "edge_triples": 1252,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 39,
+              "contexts": 39,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 3784,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 5.681917500682175,
+          "conversion_s": 2.605424340814352
+        },
+        {
+          "passed": true,
+          "nodes": 1155,
+          "edge_triples": 1252,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 39,
+              "contexts": 39,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 3784,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 5.857536618132144,
+          "conversion_s": 2.7505871057510376
+        },
+        {
+          "passed": true,
+          "nodes": 1155,
+          "edge_triples": 1252,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 39,
+              "contexts": 39,
+              "match": true
+            },
+            {
+              "nonempty": false,
+              "candidates": 0,
+              "contexts": 0,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 3784,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 5.197536034975201,
+          "conversion_s": 2.4175120177678764
+        }
+      ]
+    },
+    "M8": {
+      "with-bbox": [
+        {
+          "passed": true,
+          "nodes": 296,
+          "edge_triples": 603,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 99,
+              "contexts": 99,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 50,
+              "contexts": 50,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 104,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 13.091421039775014,
+          "conversion_s": 10.379588241223246
+        },
+        {
+          "passed": true,
+          "nodes": 296,
+          "edge_triples": 603,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 99,
+              "contexts": 99,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 50,
+              "contexts": 50,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 104,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 12.4273108583875,
+          "conversion_s": 10.3030488002114
+        },
+        {
+          "passed": true,
+          "nodes": 296,
+          "edge_triples": 603,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 99,
+              "contexts": 99,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 50,
+              "contexts": 50,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 104,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 17.877341471146792,
+          "conversion_s": 14.790678209159523
+        }
+      ],
+      "semantic-only": [
+        {
+          "passed": true,
+          "nodes": 296,
+          "edge_triples": 603,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 99,
+              "contexts": 99,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 50,
+              "contexts": 50,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 104,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 3.3984286529012024,
+          "conversion_s": 1.0067173382267356
+        },
+        {
+          "passed": true,
+          "nodes": 296,
+          "edge_triples": 603,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 99,
+              "contexts": 99,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 50,
+              "contexts": 50,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 104,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 3.16084768390283,
+          "conversion_s": 0.9474944598041475
+        },
+        {
+          "passed": true,
+          "nodes": 296,
+          "edge_triples": 603,
+          "node_id_symdiff": 0,
+          "property_differences": 0,
+          "edge_symdiff": 0,
+          "slots": [
+            {
+              "nonempty": true,
+              "candidates": 99,
+              "contexts": 99,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 50,
+              "contexts": 50,
+              "match": true
+            },
+            {
+              "nonempty": true,
+              "candidates": 104,
+              "contexts": 100,
+              "match": true
+            }
+          ],
+          "envelope_s": 3.0102035379968584,
+          "conversion_s": 0.8840067679993808
+        }
+      ]
+    }
+  },
+  "nonempty_matched": 22,
+  "empty_matched": 2
+}

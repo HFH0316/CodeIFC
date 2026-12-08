@@ -1,0 +1,90 @@
+{
+  "R0_static_5shot": {
+    "family_hit": {
+      "count": 1250,
+      "denominator": 1250,
+      "rate": 1.0
+    },
+    "cell_hit": {
+      "count": 250,
+      "denominator": 1250,
+      "rate": 0.2
+    },
+    "foreign_demo_guid": {
+      "count": 0,
+      "denominator": 1250,
+      "rate": 0.0
+    },
+    "possible_copy_instead_of_target": {
+      "count": 0,
+      "denominator": 1250,
+      "rate": 0.0
+    }
+  },
+  "R1_bm25_k3_clean": {
+    "family_hit": {
+      "count": 1240,
+      "denominator": 1250,
+      "rate": 0.992
+    },
+    "cell_hit": {
+      "count": 1208,
+      "denominator": 1250,
+      "rate": 0.9664
+    },
+    "foreign_demo_guid": {
+      "count": 1,
+      "denominator": 1250,
+      "rate": 0.0008
+    },
+    "possible_copy_instead_of_target": {
+      "count": 0,
+      "denominator": 1250,
+      "rate": 0.0
+    }
+  },
+  "R2_bm25_k5_clean": {
+    "family_hit": {
+      "count": 1241,
+      "denominator": 1250,
+      "rate": 0.9928
+    },
+    "cell_hit": {
+      "count": 1221,
+      "denominator": 1250,
+      "rate": 0.9768
+    },
+    "foreign_demo_guid": {
+      "count": 2,
+      "denominator": 1250,
+      "rate": 0.0016
+    },
+    "possible_copy_instead_of_target": {
+      "count": 0,
+      "denominator": 1250,
+      "rate": 0.0
+    }
+  },
+  "R3_bm25_k5_xsrc": {
+    "family_hit": {
+      "count": 1200,
+      "denominator": 1250,
+      "rate": 0.96
+    },
+    "cell_hit": {
+      "count": 1132,
+      "denominator": 1250,
+      "rate": 0.9056
+    },
+    "foreign_demo_guid": {
+      "count": 1,
+      "denominator": 1250,
+      "rate": 0.0008
+    },
+    "possible_copy_instead_of_target": {
+      "count": 0,
+      "denominator": 1250,
+      "rate": 0.0
+    }
+  }
+}

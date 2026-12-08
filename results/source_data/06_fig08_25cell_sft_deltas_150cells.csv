@@ -1,0 +1,76 @@
+model,base_condition_id,sft_condition_id,taxonomy_cell,information_family,operation,n_per_condition,base_normalized_match,sft_normalized_match,base_strict_match,sft_strict_match,base_crash,sft_crash,base_completed_unmatched,sft_completed_unmatched,normalized_match_delta_pp,crash_delta_pp
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,1.1,Identity/type,Fact retrieval,50,0,48,0,48,50,1,0,1,96,-98
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,1.2,Identity/type,Verification,50,0,47,0,47,50,1,0,2,94,-98
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,1.3,Identity/type,Comparison,50,0,35,0,35,50,3,0,12,70,-94
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,1.4,Identity/type,Aggregation/counting,50,0,47,0,47,50,3,0,0,94,-94
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,1.5,Identity/type,Listing/filtering,50,1,38,0,33,49,11,0,1,74,-76
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,2.1,Geometry/quantity,Fact retrieval,50,0,36,0,36,50,2,0,12,72,-96
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,2.2,Geometry/quantity,Verification,50,0,46,0,46,50,4,0,0,92,-92
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,2.3,Geometry/quantity,Comparison,50,0,46,0,46,50,3,0,1,92,-94
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,2.4,Geometry/quantity,Aggregation/counting,50,0,45,0,45,50,1,0,4,90,-98
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,2.5,Geometry/quantity,Listing/filtering,50,1,22,0,10,48,15,1,13,42,-66
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,3.1,Semantic property,Fact retrieval,50,0,25,0,25,50,1,0,24,50,-98
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,3.2,Semantic property,Verification,50,0,47,0,47,50,1,0,2,94,-98
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,3.3,Semantic property,Comparison,50,0,39,0,39,47,0,3,11,78,-94
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,3.4,Semantic property,Aggregation/counting,50,0,37,0,37,50,7,0,6,74,-86
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,3.5,Semantic property,Listing/filtering,50,0,35,0,9,49,13,1,2,70,-72
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,4.1,Construction relation,Fact retrieval,50,0,19,0,3,50,16,0,15,38,-68
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,4.2,Construction relation,Verification,50,1,47,1,47,49,0,0,3,92,-98
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,4.3,Construction relation,Comparison,50,3,22,3,22,47,12,0,16,38,-70
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,4.4,Construction relation,Aggregation/counting,50,0,41,0,41,50,6,0,3,82,-88
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,4.5,Construction relation,Listing/filtering,50,0,38,0,13,48,8,2,4,76,-80
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,5.1,Spatial containment,Fact retrieval,50,0,32,0,32,50,3,0,15,64,-94
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,5.2,Spatial containment,Verification,50,0,21,0,21,50,0,0,29,42,-100
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,5.3,Spatial containment,Comparison,50,0,47,0,47,50,1,0,2,94,-98
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,5.4,Spatial containment,Aggregation/counting,50,0,48,0,48,50,1,0,1,96,-98
+Qwen14,qwen_14b_unadapted,qwen_14b_ifc_sft,5.5,Spatial containment,Listing/filtering,50,0,37,0,1,50,5,0,8,74,-90
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,1.1,Identity/type,Fact retrieval,50,1,27,1,27,49,23,0,0,52,-52
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,1.2,Identity/type,Verification,50,0,22,0,22,50,26,0,2,44,-48
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,1.3,Identity/type,Comparison,50,4,4,4,4,41,45,5,1,0,8
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,1.4,Identity/type,Aggregation/counting,50,0,11,0,11,50,38,0,1,22,-24
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,1.5,Identity/type,Listing/filtering,50,6,0,1,0,43,47,1,3,-12,8
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,2.1,Geometry/quantity,Fact retrieval,50,0,2,0,2,49,43,1,5,4,-12
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,2.2,Geometry/quantity,Verification,50,0,4,0,4,49,34,1,12,8,-30
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,2.3,Geometry/quantity,Comparison,50,0,19,0,19,50,31,0,0,38,-38
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,2.4,Geometry/quantity,Aggregation/counting,50,0,0,0,0,50,50,0,0,0,0
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,2.5,Geometry/quantity,Listing/filtering,50,2,0,1,0,45,48,3,2,-4,6
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,3.1,Semantic property,Fact retrieval,50,0,5,0,5,50,40,0,5,10,-20
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,3.2,Semantic property,Verification,50,0,21,0,21,49,25,1,4,42,-48
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,3.3,Semantic property,Comparison,50,0,16,0,16,50,31,0,3,32,-38
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,3.4,Semantic property,Aggregation/counting,50,2,14,2,14,47,35,1,1,24,-24
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,3.5,Semantic property,Listing/filtering,50,7,0,2,0,40,50,3,0,-14,20
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,4.1,Construction relation,Fact retrieval,50,0,0,0,0,48,23,2,27,0,-50
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,4.2,Construction relation,Verification,50,1,28,1,28,49,21,0,1,54,-56
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,4.3,Construction relation,Comparison,50,0,0,0,0,48,50,2,0,0,4
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,4.4,Construction relation,Aggregation/counting,50,0,0,0,0,49,44,1,6,0,-10
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,4.5,Construction relation,Listing/filtering,50,0,0,0,0,49,39,1,11,0,-20
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,5.1,Spatial containment,Fact retrieval,50,2,0,2,0,48,49,0,1,-4,2
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,5.2,Spatial containment,Verification,50,0,0,0,0,50,50,0,0,0,0
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,5.3,Spatial containment,Comparison,50,1,0,1,0,49,50,0,0,-2,2
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,5.4,Spatial containment,Aggregation/counting,50,0,8,0,8,50,37,0,5,16,-26
+Qwen7,qwen_7b_unadapted,qwen_7b_ifc_sft,5.5,Spatial containment,Listing/filtering,50,0,1,0,0,50,40,0,9,2,-20
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,1.1,Identity/type,Fact retrieval,50,17,12,17,12,21,38,12,0,-10,34
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,1.2,Identity/type,Verification,50,28,0,28,0,17,50,5,0,-56,66
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,1.3,Identity/type,Comparison,50,3,35,3,35,41,10,6,5,64,-62
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,1.4,Identity/type,Aggregation/counting,50,0,1,0,1,50,49,0,0,2,-2
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,1.5,Identity/type,Listing/filtering,50,0,1,0,0,50,49,0,0,2,-2
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,2.1,Geometry/quantity,Fact retrieval,50,17,22,17,22,24,20,9,8,10,-8
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,2.2,Geometry/quantity,Verification,50,5,21,5,21,37,17,8,12,32,-40
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,2.3,Geometry/quantity,Comparison,50,0,23,0,23,27,25,23,2,46,-4
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,2.4,Geometry/quantity,Aggregation/counting,50,0,45,0,45,50,2,0,3,90,-96
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,2.5,Geometry/quantity,Listing/filtering,50,2,1,1,1,41,39,7,10,-2,-4
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,3.1,Semantic property,Fact retrieval,50,17,19,17,19,24,27,9,4,4,6
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,3.2,Semantic property,Verification,50,4,16,4,16,34,33,12,1,24,-2
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,3.3,Semantic property,Comparison,50,17,33,17,33,16,15,17,2,32,-2
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,3.4,Semantic property,Aggregation/counting,50,2,6,2,6,47,43,1,1,8,-8
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,3.5,Semantic property,Listing/filtering,50,2,0,1,0,43,50,5,0,-4,14
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,4.1,Construction relation,Fact retrieval,50,0,0,0,0,16,42,34,8,0,52
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,4.2,Construction relation,Verification,50,1,0,1,0,20,48,29,2,-2,56
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,4.3,Construction relation,Comparison,50,15,2,15,2,16,44,19,4,-26,56
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,4.4,Construction relation,Aggregation/counting,50,0,0,0,0,30,48,20,2,0,36
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,4.5,Construction relation,Listing/filtering,50,0,0,0,0,20,48,30,2,0,56
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,5.1,Spatial containment,Fact retrieval,50,7,4,7,4,33,46,10,0,-6,26
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,5.2,Spatial containment,Verification,50,6,1,6,1,22,49,22,0,-10,54
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,5.3,Spatial containment,Comparison,50,11,16,11,16,28,34,11,0,10,12
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,5.4,Spatial containment,Aggregation/counting,50,7,0,7,0,41,50,2,0,-14,18
+DeepSeek7,deepseek_7b_unadapted,deepseek_7b_ifc_sft,5.5,Spatial containment,Listing/filtering,50,1,0,0,0,27,50,22,0,-2,46

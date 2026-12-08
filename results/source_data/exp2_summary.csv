@@ -1,0 +1,6 @@
+condition,n,normalized_pass_count,normalized_pass_pct,strict_pass_count,strict_pass_pct,crash_pct,name_error_count,syntax_error_count,attribute_error_count,unmatched_pct,failed_reference_count,api_error_count,in_distribution_normalized_pass_pct,delta_pp
+Base,250,1,0.4,1,0.4,99.6,249,0,0,0.0,0,0,0.48,-0.07999999999999996
+R2_bm25_k5_clean,250,213,85.2,182,72.8,0.4,0,0,0,14.4,0,0,87.76,-2.5600000000000023
+IFC_SFT,250,177,70.8,176,70.4,20.8,10,42,0,8.4,0,0,75.6,-4.799999999999997
+GPT5_5,250,242,96.8,233,93.2,0.0,0,0,0,3.2,0,0,73.52,23.28
+F1-F2 IFC-SFT / F3-F5 GPT-5.5,250,222,88.8,213,85.2,7.6,8,11,0,3.6,0,0,80.16,8.64
