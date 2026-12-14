@@ -1,10 +1,9 @@
 <div align="center">
 
-<h1>CodeIFC</h1>
-<p><strong>Adapting language models for code-based BIM querying through source-linked program supervision</strong></p>
+<h1>CodeIFC: Executable openBIM querying with language models through source-linked IFC program supervision</h1>
 <p>Fuhao Hou<sup>1</sup> · Yinyi Wei<sup>1</sup> · Xiao Li<sup>1,∗</sup> · Zisheng Liu<sup>2</sup> · Yimo Zhu<sup>1</sup></p>
-<p><sup>1</sup> Department of Civil Engineering, The University of Hong Kong<br>
-<sup>2</sup> Department of Construction Management and Intelligence, The Hong Kong Polytechnic University<br>
+<p><sup>1</sup> CI3 Lab, Department of Civil Engineering, The University of Hong Kong, Hong Kong, China<br>
+<sup>2</sup> Department of Construction Management and Intelligence, The Hong Kong Polytechnic University, Hong Kong, China<br>
 <sup>∗</sup> Corresponding author</p>
 
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging_Face-Dataset-ffce53)](https://huggingface.co/datasets/HFH0316/CodeIFC/tree/v1.0.0)
@@ -21,9 +20,11 @@
 
 ## Overview and scope
 
-1. **Build executable supervision.** CodeIFC binds questions and Python/IfcOpenShell programs to the same project entities and filters records by execution. Taxonomy-aware capping retains 27,142 records from a pool of 48,897. On eight measured models, exporting semantic facts directly to JSON without Neo4j or bounding boxes broke even after 2–4 repeated workload sessions.
-2. **Evaluate programs on their source models.** The 25-cell benchmark distinguishes matching outputs, crashes and completed-but-unmatched results. With five retrieved training exemplars, unadapted Qwen14 matched 87.76% of 1,250 queries. The paper audited 22,500 exemplar pairs for leakage across four conditions. Median request latency for five-example BM25 was 2.04× that of zero-shot IFC-SFT on 50 matched queries.
-3. **Compare models and wording across projects.** A five-fold comparison with supplied family labels measures complementarity between adapted Qwen14 and GPT-5.5. A separate 250-question experiment measures zero-retrain transfer to five unseen IFC2X3 projects using paired wording editions. BIM Copilot illustrates the engineering application.
+CodeIFC turns natural-language questions into Python programs that query native IFC files through IfcOpenShell. Each question and reference program share a binding to the same source model. The offline pipeline checks programs by execution and caps the number of records per taxonomy cell, retaining 27,142 of 48,897 records. At query time, users can inspect the generated code and its output.
+
+1. **Prepare supervision offline.** On eight measured models, exporting semantic facts directly to JSON without Neo4j or bounding boxes broke even after 2–4 repeated workload sessions (Table 11).
+2. **Compare fine-tuning and retrieval.** On 1,250 queries, Qwen14 reached 75.60% normalized Pass@1 after LoRA fine-tuning and 87.76% with five BM25 examples and no weight updates. The retrieval run took 2.04× as long at the median on 50 matched requests. Excluding same-source examples reduced Pass@1 on construction relations from 77.2% to 54.4% (Table 9 and Table S9).
+3. **Test transfer with paired questions.** On five unseen IFC2X3 projects, BM25 led on the original wording (71.6%). GPT-5.5 led after disambiguation (96.8%). These results cover the same 250 tasks under both wording conditions (Table 10).
 
 ## Dataset
 
@@ -194,13 +195,13 @@ Each row represents one fixed generation condition over all 1,250 benchmark reco
 | DS-V4-Pro | External | 618 | **49.44%** | 40.40% | 32.72% |
 | Claude Opus 5 | External | 853 | **68.24%** | 57.84% | 2.56% |
 
-Under the supplied true family labels, the five-fold selection between adapted Qwen14 and GPT-5.5 matches **1,002/1,250 (80.16%)**. This is a selection analysis on recorded outputs. Deployment would require a way to assign families to new queries. [Selection source data](results/source_data/07_fig10_complementarity_and_selection.csv)
+With supplied information-family labels, five-fold selection (Table 8) between adapted Qwen14 and GPT-5.5 matches **1,002/1,250 (80.16%)**. This is a selection analysis on recorded outputs. Deployment would require a way to assign families to new queries. [Selection source data](results/source_data/07_fig10_complementarity_and_selection.csv)
 
 <p align="center"><img src="assets/fig11_rag_and_unseen_transfer.png" width="900" alt="Figure 11. Retrieval accuracy and median latency on the main benchmark, and paired wording results on five unseen IFC2X3 projects"></p>
 
-### BM25 retrieval vs. IFC-SFT · Table 10
+### BM25 retrieval vs. IFC-SFT · Table 9
 
-Normalized Pass@1 covers 1,250 queries. Median request latency uses the same 50 queries for all five conditions. R3 retrieves examples exclusively from other sources. [Match counts](results/source_data/exp3_summary.csv) · [Matched latency](results/source_data/exp3_latency_matched_50.csv)
+Pass@1 uses the original 1,250-query runs. Median request latency was measured separately on the same 50 queries for all five conditions. R3 retrieves examples exclusively from other sources. The study checked 22,500 query–example pairs for shared record keys, normalized questions and binding contexts. [Match counts](results/source_data/exp3_summary.csv) · [Matched latency](results/source_data/exp3_latency_matched_50.csv)
 
 | Qwen14 condition | Pass@1 | Median latency |
 |---|---:|---:|
@@ -210,9 +211,9 @@ Normalized Pass@1 covers 1,250 queries. Median request latency uses the same 50 
 | `R2_bm25_k5_clean` | **87.76%** | 79.85 s |
 | `R3_bm25_k5_xsrc` | 82.32% | 80.15 s |
 
-### Unseen IFC2X3 transfer · Table 11
+### Unseen IFC2X3 transfer · Table 10
 
-Each percentage uses the same 250 records across U1–U5. The disambiguated edition revises 178 questions and retains 72 verbatim. Scoring used the original generated programs without syntax repair. The fixed hybrid uses IFC-SFT for families 1–2 and GPT-5.5 for families 3–5. [Paired outcomes by wording decision](results/source_data/exp2b_paired_subset_summary.csv)
+Each percentage uses the same 250 records across U1–U5. The disambiguated edition revises 178 questions and retains 72 verbatim. Across the 72 unchanged questions, each condition gained zero or one net pass between runs. Scoring used the original generated programs without syntax repair. The fixed hybrid uses IFC-SFT for families 1–2 and GPT-5.5 for families 3–5. [Paired outcomes by wording decision](results/source_data/exp2b_paired_subset_summary.csv)
 
 | Condition | Unedited Pass@1 | Disambiguated Pass@1 |
 |---|---:|---:|
@@ -231,7 +232,7 @@ docs/         Taxonomy definitions and evaluation scopes
 evaluation/   Execution evaluator, helper library and submission adapter
 pipeline/     Offline task construction, validation and sampling
 retrieval/    Deterministic BM25 and static exemplar selection
-results/      Paper source data, table/figure index and Table 8 arithmetic
+results/      Paper source data, figure and table index, and Table 7 cost calculations
 sources/      Pinned manifest, downloader and upstream notices
 tests/        Evaluator and release checks
 ```

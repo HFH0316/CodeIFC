@@ -11,7 +11,7 @@ python -m pip install ifcopenshell==0.8.4.post1
 python pipeline/extract_json_no_neo4j.py --ifc ifcs/duplex_arc.ifc --mode semantic-only --output duplex-facts
 ```
 
-Use `--mode with-AABB` for the complete graph projection. In the eight-source study, the mode preserved node identities and properties, directed edges and selected contexts. The `semantic-only` mode omits the six minimum and maximum axis-aligned bounding-box coordinates. The remaining properties and tested request bindings matched, and measured reuse break-even ranged from two to four sessions across the eight sources (Table 13).
+Use `--mode with-AABB` for the complete graph projection. In the eight-source study, the mode preserved node identities and properties, directed edges and selected contexts. The `semantic-only` mode omits the six minimum and maximum axis-aligned bounding-box coordinates. The remaining properties and tested request bindings matched, and measured reuse break-even ranged from two to four sessions across the eight sources (Table 11 and Supplementary Table S8).
 
 ## Start a database-backed construction run
 
